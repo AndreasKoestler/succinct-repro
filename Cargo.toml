@@ -1,0 +1,13 @@
+[package]
+name = "succinct-repro"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+sp1-sdk = "5.2.1"
+tokio = "1.47.1"
+sp1-cc-host-executor = { path = "crates/sp1-contract-call/crates/host-executor" }
+anyhow = "1.0.99"
+alloy = "1.0.25"
+clap = "4.5.45"
+url = "2.5.6"

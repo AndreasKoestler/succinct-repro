@@ -1,0 +1,57 @@
+# Compiler files
+cache/
+out/
+
+# Ignores development broadcast logs
+!/broadcast
+/broadcast/*/31337/
+/broadcast/**/dry-run/
+
+# Docs
+docs/
+
+# Dotenv file
+.env
+broadcast/
+
+# Added by cargo
+/target
+
+# Solidity/Foundry specific ignores
+# Build artifacts
+cache_forge/
+out_forge/
+cache_sp/
+out_sp/
+
+# Foundry specific
+cache/
+out/
+broadcast/
+cache_forge/
+out_forge/
+
+# Solidity compilation artifacts
+*.sol.js
+*.sol.js.map
+
+# Hardhat artifacts (if using alongside Foundry)
+cache_hardhat/
+artifacts/
+typechain/
+typechain-types/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Private keys and sensitive files
+*.pem
+*.key
+.secret
+.secrets
